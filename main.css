@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.navbar {
+    background-color: #193052;
+}
+
+
+
+#cabecalho .nav .nav-link.active {
+    background-color: 	#faeab7;
+    color: #193052;
+}
+
+#cabecalho .nav .nav-link,
+.navbar-brand,
+.navbar-brand:hover,
+.nav-produtos .nav-link.active:hover {
+    color: #faeab7;
+}
+
+#cabecalho h2 {
+    font-size: 12px;
+    align-items: center;
+    color: #f8f4e6;
+}
+
+.navbar-toggler {
+    background-color: #f8f4e6;
+}
+
+.section-title {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+#MSAGItem:hover {
+    border-radius: 8px;
+    background-color: #90afdf;
+    color: #faeab7;
+
+}
+
+.text-colored {
+    color: #43669b;
+}
+
+.nav-produtos .nav-link.active,
+#fale-conosco button {
+    background-color: #193052;
+    color: #faeab7;
+}
+
+#btnEnv {
+    background-color: #193052;
+    color:#faeab7;
+    border: none;
+}
+
+#btnEnv:hover {
+    color: #f7da7d;
+}
+
+.nav-produtos .nav-link:hover {
+    color: #193052;
+}
+
+.social-links li {
+    list-style: none;
+    display: inline;
+}
+
+.social-links a {
+    text-decoration: none;
+}
+
+footer a {
+    text-decoration: none;
+    color:#f7da7d;
+}
+
+footer a:hover {
+    color:#fcc40c;
+}
+
+footer p {
+    text-align: center;
+    background-color: #193052;
+    color:#f8f4e6;
+    padding: 20px;
+}
+
+
+
+@media (max-width: 767px) {
+    .carousel-item img {
+        max-width: 100%;
+        height: auto;
+    }
+}

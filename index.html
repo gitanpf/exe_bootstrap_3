@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+            <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/css/bootstrap.min.css">
+            <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+                <link rel="stylesheet" href="./css/main.css">
+</head>
+<body>
+    <header class="navbar navbar-expand-lg sticky-top p-4" id="cabecalho">
+        <div class="container">
+            <h1 class="navbar-brand m-0 section-title">AURORA BOREA</h1><h2 class="navbar-brand m-0 p-4"> A luz da ciência na sua pele.</h2>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu-navegacao">
+                <span class="navbar-toggler-icon me-1"></span>
+            </button>
+            <nav class="navbar-collapse collapse justify-content-end" id="menu-navegacao">
+                <ul class="nav nav-pills d-block d-md-flex">
+                    <li class="nav-item fw-bold">
+                        <a href="#Fotos" class="nav-link">
+                            <i class="bi bi-camera me-1"></i>
+                            Fotos
+                        </a>
+                    </li>
+                    <li class="nav-item fw-bold">
+                        <a href="#MSAG" class="nav-link">
+                            <i class="bi bi-chat-square-heart me-1"></i>
+                            Mais sobre a gente
+                        </a>
+                    </li>
+                    <li class="nav-item fw-bold">
+                        <a href="#Produtos" class="nav-link">
+                            <i class="bi bi-box me-1"></i>
+                            Nossos produtos
+                        </a>
+                    </li>
+                    <li class="nav-item fw-bold">
+                        <a href="#Contato" class="nav-link">
+                            <i class="bi bi-chat-left-text me-1"></i>
+                            Contato
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <div data-bs-spy="scroll" data-bs-target="cabecalho" data-bs-smooth-scroll="true">
+        <section id="Fotos">
+            <div class="carousel slide" data-bs-ride="carousel" id="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active" data-bs-interval="3000">
+                        <img src="images/img  (1).png" alt="Fotografia de uma modelo utilizando os produtos da Aurora Borea.">
+                    </div>
+                    <div class="carousel-item" data-bs-interval="3000">
+                        <img src="images/img  (3).png" alt="Fotografia da logo da Aurora Borea repetidos.">
+                    </div>
+                    <div class="carousel-item" data-bs-interval="3000">
+                        <img src="images/img  (2).png" alt="Fotografia de uma modelo posando junto aos produtos Aurora Borea.">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carousel" class="active" data-bs-slide-to="0"></button>
+                    <button type="button" data-bs-target="#carousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#carousel" data-bs-slide-to="2"></button>
+                </div>
+            </div>
+        </section>
+        <section id="MSAG" class="pt-5 pb-5">
+            <div class="container">
+                <div class="row">
+                    <h2 class="section-title text-center">Para todas <span class="text-colored">as ocasiões</span></h2>
+                </div>
+                <div class="row mt-4">
+                    <div class="col-md-4" id="MSAGItem">
+                        <img src="images/eventos/aniversario.jpg" alt="" class="d-block w-100 rounded mb-2">
+                        <h3 class="section-title text-colored fs-4">
+                            <i class="bi bi-book"></i>
+                            Nossa História
+                        </h3>
+                        <p>
+                            A Aurora Borea nasceu da fascinação pela resiliência da natureza no Círculo Polar Ártico. Inspirados pela pureza das luzes do norte e pela força das plantas que florescem sob o gelo, decidimos unir a alta biotecnologia ao ritual de autocuidado. O que começou como uma busca por ingredientes puros transformou-se em uma experiência completa de bem-estar, onde cada produto é um convite para desacelerar e reencontrar sua própria luz interior.
+                        </p>
+                    </div>
+                    <div class="col-md-4" id="MSAGItem">
+                        <img src="images/eventos/casamento.jpg" alt="" class="d-block w-100 rounded mb-2">
+                        <h3 class="section-title text-colored fs-4">
+                            <i class="bi bi-leaf"></i>
+                            Comprometimento com o Meio Ambiente
+                        </h3>
+                        <p>
+                            Acreditamos que a beleza não deve custar o futuro do planeta. Por isso, operamos sob um sistema de Beleza Consciente, priorizando fórmulas 100% veganas, biodegradáveis e livres de toxinas. Nosso compromisso se estende ao ciclo de vida de nossas embalagens: incentivamos o uso de refis sustentáveis e utilizamos materiais de baixo impacto ambiental, garantindo que o cuidado com você seja também um cuidado com a Terra.
+                        </p>
+                    </div>
+                    <div class="col-md-4" id="MSAGItem">
+                        <img src="images/eventos/confraternizacoes.jpg" alt="" class="d-block w-100 rounded mb-2">
+                        <h3 class="section-title text-colored fs-4">
+                            <i class="bi bi-globe-americas"></i>
+                            Entrega Rápida e Segura
+                        </h3>
+                        <p>
+                            Entendemos que o seu momento de autocuidado não pode esperar. Por isso, a Aurora Borea conta com uma rede logística inteligente que garante uma entrega ágil e monitorada em cada etapa. Seus produtos são embalados com proteção reforçada e materiais eco-friendly, assegurando que cada frasco prismático chegue intacto e perfeito às suas mãos, com a rapidez que sua rotina exige e a segurança que você merece.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="Produtos" class="pt-5 pb-5">
+            <div class="container">
+                <div class="row">
+                    <h2 class="section-title text-center mb-5">
+                        Nossos <span class="text-colored">produtos</span>
+                    </h2>
+                </div>
+                <div class="row">
+                    <div class="col-md-2">
+                        <aside>
+                            <nav class="nav nav-pills flex-column nav-produtos">
+                                <button type="button" data-bs-toggle="tab" data-bs-target="#BestSellers" class="fw-bold text-start nav-link text-colored active">Best Sellers</button>
+                                <button type="button" data-bs-toggle="tab" data-bs-target="#Relax" class="fw-bold text-start nav-link text-colored">Relax</button>
+                                <button type="button" data-bs-toggle="tab" data-bs-target="#Hair" class="fw-bold text-start nav-link text-colored">Hair</button>
+                                <button type="button" data-bs-toggle="tab" data-bs-target="#ToGo" class="fw-bold text-start nav-link text-colored">To Go</button>
+                                <button type="button" data-bs-toggle="tab" data-bs-target="#Refil" class="fw-bold text-start nav-link text-colored">Refil</button>
+                            </nav>
+                        </aside>
+                    </div>
+                    <div class="col-md-10">
+                        <div class="tab-content">
+                            <div class="tab-pane active" id="BestSellers">
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="./images/img  (25).png" alt="Sérum Prismático">
+                                        <h5 class="text-colored fw-bold mt-2">Sérum Prismático</h5>
+                                        <p>
+                                            Brilho instantâneo e barreira anti-poluição.
+                                        </p>
+                                        <p>
+                                            Vitamina C Estabilizada + Extrato de Alga Polar.
+                                        </p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="./images/img  (26).png" alt="Bálsamo da Meia-Noite">
+                                        <h5 class="text-colored fw-bold mt-2">Bálsamo da Meia-Noite</h5>
+                                        <p>
+                                            Recuperação celular intensiva enquanto você dorme.
+                                        </p>
+                                        <p>
+                                            Melatonina Tópica + Bakuchiol (alternativa ao retinol).
+                                        </p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="./images/img  (27).png" alt="Névoa de Oxigênio">
+                                        <h5 class="text-colored fw-bold mt-2">Névoa de Oxigênio</h5>
+                                        <p>
+                                            Hidratação rápida para quem usa telas o dia todo.
+                                        </p>
+                                        <p>
+                                            Ácido Hialurônico de baixo peso molecular + Filtro de Luz Azul.
+                                        </p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="./images/img  (11).png" alt="Hidratante Corporal Prismático Intensivo">
+                                        <h5 class="text-colored fw-bold mt-2">Hidratante Corporal Prismático Intensivo</h5>
+                                        <p>
+                                            Uma carícia de luminosidade que derrete na pele, transformando a hidratação diária em um véu de brilho acetinado e maciez profunda.
+                                        </p>
+                                        <p>
+                                            Formulado com uma base rica de manteiga de Karité, extrato de pérolas árticas e biotecnologia de micropartículas prismáticas que refletem a luz natural.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="Relax">
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="images/img  (15).png" alt="Pantufas de material reciclado na cor creme.">
+                                        <h5 class="text-colored fw-bold mt-2">Chinelos de Nuvem Aurora</h5>
+                                        <p>
+                                            O toque final de conforto para seus pés, proporcionando uma sensação de caminhar sobre o algodão.
+                                        </p>
+                                        <p>
+                                            Confeccionados em seda-getim tecnológica acolchoada com solado ergonômico em materiais reciclados de alta densidade. Temos em todos os tamanhos (do 34 ao 45).
+                                        </p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="images/img  (24).png" alt="Faixa de cabelo em seda com a logo da marca Aurora Borea em azul.">
+                                        <h5 class="text-colored fw-bold mt-2">Faixa de Cabelo Prismática em Seda</h5>
+                                        <p>
+                                            Um toque suave e luxuoso que abraça seu cabelo com delicadeza, protegendo-o enquanto você desfruta de um ritual de autocuidado com estilo e conforto.
+                                        </p>
+                                        <p>
+                                            Confeccionada com seda de amoreira 100% natural de alta qualidade, tingida com pigmentos orgânicos e com acabamento em elástico macio e ajustável para um encaixe perfeito.
+                                        </p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="images/img  (5).png" alt="Coleção de Óleos Essenciais Singulares, quatro frascos com óleos essenciais naturais.">
+                                        <h5 class="text-colored fw-bold mt-2">Coleção de Óleos Essenciais Singulares</h5>
+                                        <p>
+                                            Gotas de purificação e equilíbrio mental disponíveis nos aromas Alecrim do Ártico, Lavanda, Cedro e Bergamota.
+                                        </p>
+                                        <p>
+                                            Óleos 100% puros e orgânicos, extraídos por destilação a vapor para preservar a potência das plantas.
+                                        </p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="images/img  (6).png" alt="Difusor de Ambiente Aurora de vidro em azul fosco, com varetas de algodão.">
+                                        <h5 class="text-colored fw-bold mt-2">Difusor de Ambiente Aurora</h5>
+                                        <p>
+                                            Transforma a atmosfera da sua casa em um santuário de paz através da névoa aromática constante.
+                                        </p>
+                                        <p>
+                                            Recipiente de vidro jateado com varetas de fibra de algodão de alta absorção para difusão homogênea.
+                                        </p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="images/img  (22).png" alt="Roupão feito com a tecnologia da microfibra de bambu na cor creme.">
+                                        <h5 class="text-colored fw-bold mt-2">Roupão Aurora</h5>
+                                        <p>
+                                            Roupão feito com a tecnologia da microfibra de bambu, não amassa, evapora a água facilmente, ideal para o seu momento.
+                                        </p>
+                                        <p>
+                                            Temos em diversos tamanhos (P, M, G, GG, XGG, G1, G2, G3 e G4).
+                                        </p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="images/img  (19).png" alt="Vela Aromática Prismática da Aurora Borea.">
+                                        <h5 class="text-colored fw-bold mt-2">Vela Aromática Prismática</h5>
+                                        <p>
+                                            Uma luz suave que dança como as auroras, preenchendo o ambiente com uma sensação de serenidade e aquecimento para a alma.
+                                        </p>
+                                        <p>
+                                            Elaborada com um blend exclusivo de ceras vegetais sustentáveis, pavio de algodão orgânico e infusão de óleos essenciais árticos purificadores.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="Hair">
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="images/img  (9).png" alt="Kit Duo Prismático: Shampoo & Condicionador Aurora Borea.">
+                                        <h5 class="text-colored fw-bold mt-2">Kit Duo Prismático: Shampoo & Condicionador Aurora Borea</h5>
+                                        <p>
+                                            O ritual definitivo de purificação e selamento capilar; enquanto o shampoo limpa magneticamente, o condicionador cria um véu de luz e seda, transformando a saúde dos fios do córtex às cutículas.
+                                        </p>
+                                        <p>
+                                            Um sistema de biotecnologia capilar 100% Vegano e Consciente (Zero Sulfatos, Parabenos, Petrolatos e Silicones), formulado com queratina vegetal e extratos de plantas árticas resilientes em embalagens eco-friendly.
+                                        </p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="images/img  (7).png" alt="Gelatina Capilar Prismática Aurora Borea.">
+                                        <h5 class="text-colored fw-bold mt-2">Gelatina Capilar Prismática</h5>
+                                        <p>
+                                            Definição perfeita e fixação flexível com um efeito de brilho molhado cristalino.
+                                        </p>
+                                        <p>
+                                            Base de colágeno vegetal e biopolímeros extraídos de musgos árticos para hidratação prolongada.
+                                        </p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="images/img  (16).png" alt="Máscara Capilar de Hidratação Noturna Aurora Borea.">
+                                        <h5 class="text-colored fw-bold mt-2">Máscara Capilar de Hidratação Noturna</h5>
+                                        <p>
+                                            Um tratamento intensivo que restaura a fibra capilar enquanto você desfruta do seu sono da beleza.
+                                        </p>
+                                        <p>
+                                            Formulada com ácido hialurônico de baixo peso molecular e células-tronco de plantas árticas resistentes.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="ToGo">
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="images/img  (14).png" alt="Headphone cancelador de ruídos, na cor creme e com detalhes holográficos.">
+                                        <h5 class="text-colored fw-bold mt-2">Headphone Aurora Immerse (High-End)</h5>
+                                        <p>
+                                            Um portal de silêncio absoluto; o isolamento acústico premium permite que você mergulhe em suas meditações ou músicas com a clareza de um auditório privado.
+                                        </p>
+                                        <p>
+                                            Estrutura em alumínio aeronáutico escovado, almofadas em espuma de memória revestidas com couro proteico vegano e acabamento externo em polímero prismático sensível ao toque.
+                                        </p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="images/img  (12).png" alt="Garrafa de Água Prismática Térmica na cor creme.">
+                                        <h5 class="text-colored fw-bold mt-2">Garrafa de Água Prismática Térmica</h5>
+                                        <p>
+                                            Hidratação em temperatura perfeita do primeiro ao último gole, com um design ergonômico que transforma o ato de beber água em um momento de pausa elegante.
+                                        </p>
+                                        <p>
+                                            Fabricada em aço inoxidável de parede dupla (304), isolamento a vácuo de alto desempenho e revestimento externo em cerâmica fosca com logo gravado a laser.
+                                        </p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="images/img  (13).png" alt="Necessaire Prismática Travel Deluxe na cor creme.">
+                                        <h5 class="text-colored fw-bold mt-2">Necessaire Prismática Travel Deluxe</h5>
+                                        <p>
+                                            Organização impecável com um toque de magia; seu acabamento reflete as cores da aurora boreal, protegendo seus essenciais com elegância e sofisticação em qualquer viagem.
+                                        </p>
+                                        <p>
+                                            Confeccionada em material sintético de alta tecnologia com efeito holográfico sutil, forro interno impermeável de fácil higienização e fechamento em zíper metálico reforçado com banho de ouro rosê.
+                                        </p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="images/img  (18).png" alt="Infusão de Chá Boreal (Blend Relaxante).">
+                                        <h5 class="text-colored fw-bold mt-2">Infusão de Chá Boreal (Blend Relaxante)</h5>
+                                        <p>
+                                            Um abraço quente em forma de bebida; seu aroma floral e notas terrosas preparam o corpo para o descanso profundo e acalmam o sistema nervoso.
+                                        </p>
+                                        <p>
+                                            Blend exclusivo de ervas orgânicas colhidas manualmente, incluindo camomila selvagem, melissa, flores de lavanda e um toque secreto de bagas árticas desidratadas.
+                                        </p>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="images/img  (17).png" alt="Salmão">
+                                        <h5 class="text-colored fw-bold mt-2">App Aurora Borea (Meditate & Sounds)</h5>
+                                        <p>
+                                            O centro de comando do seu bem-estar; acesse meditações guiadas exclusivas e crie paisagens sonoras personalizadas com sons reais de chuva, lareira crepitante e ventos polares.
+                                        </p>
+                                        <p>
+                                            Interface minimalista desenvolvida com biotecnologia sonora, oferecendo áudios em 8D e frequências binaturais gravadas em ambientes naturais preservados.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="Refil">
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <img class="d-block w-100" src="images/img  (8).png" alt="Kit Refil Sustentável: Shampoo & Condicionador">
+                                        <h5 class="text-colored fw-bold mt-2">Kit Refil Sustentável: Shampoo & Condicionador</h5>
+                                        <p>
+                                            A consciência tranquila de manter o seu ritual de beleza intacto enquanto reduz drasticamente o descarte de resíduos; a mesma fórmula luxuosa em um formato que respeita o ciclo da natureza.
+                                        </p>
+                                        <p>
+                                            Embalagens de polímero verde (proveniente de cana-de-açúcar) 100% recicláveis, contendo as fórmulas originais zero sulfato e veganas, com bicos de precisão que facilitam a reposição sem desperdício.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>  
+        <section id="Contato" class="pt-5 pb-5">
+            <div class="container">
+                <div class="row">
+                    <h2 class="section-title text-center"><span class="text-colored">Contato</span></h2>
+                </div>
+                <div class="row">
+                    <div class="col-md-7 mb-5">
+                        <form>
+                            <div class="mb-3">
+                                <label for="nome" class="form-label fw-bold text-colored">Seu nome</label>
+                                <input type="text" id="nome" class="form-control" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label fw-bold text-colored">Seu e-mail</label>
+                                <input type="email" id="email" class="form-control" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="telefone" class="form-label fw-bold text-colored">Seu telefone (opcional)</label>
+                                <input type="tel" id="telefone" class="form-control">
+                            </div>
+                            <div class="mb-3">
+                                <label for="mensagem" class="form-label fw-bold text-colored">Sua mensagem</label>
+                                <textarea class="form-control" id="mensagem" required></textarea>
+                            </div>
+                            <button type="submit" class="btn fw-bold" id="btnEnv">Enviar</button>
+                        </form>
+                    </div>
+                    <div class="col-md-5">
+                        <div class="row">
+                            <h3 class="section-title fs-4 text-colored">
+                                Redes sociais
+                            </h3>
+                            <ul class="social-links">
+                                <li class="fs-5">
+                                    <a href="#">
+                                        <i class="bi bi-facebook text-colored"></i>
+                                    </a>
+                                </li>
+                                <li class="fs-5 ms-1 me-1">
+                                    <a href="#">
+                                        <i class="bi bi-instagram text-colored"></i>
+                                    </a>
+                                </li>
+                                <li class="fs-5">
+                                    <a href="#">
+                                        <i class="bi bi-whatsapp text-colored"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="row mt-4">
+                            <h3 class="section-title fs-4 text-colored">
+                                Endereço
+                            </h3>
+                            <p>
+                                Rua Teste Exemplo nº 145, Bairro Bootstrap - São Paulo - SP
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+<footer>
+    <p>
+        Aurora Borea &copy; - Todos Os Direitos Reservados a 
+        <a href="https://github.com/gitanpf">Anelise</a>
+    </p>
+</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
